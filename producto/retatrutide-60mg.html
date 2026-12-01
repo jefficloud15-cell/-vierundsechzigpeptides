@@ -166,6 +166,13 @@ function ppAdd(){
 }
 /* modo claro: misma preferencia que el catálogo */
 function ppTheme(){var l=document.body.classList.toggle('light');try{localStorage.setItem('vp_theme',l?'light':'dark')}catch(e){}}
+/* oferta vigente (se apaga sola) */
+(function(){ if(Date.now()>new Date("2026-12-01T23:59:59-06:00").getTime())return;
+  var f=function(n){return "\u20a1"+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,".");};
+  var pr=document.querySelector('.pp-price'); if(!pr)return; pr.textContent=f(148000); pr.setAttribute('data-crc',f(148000));
+  var o=document.createElement('div'); o.style.cssText='font-size:14px;opacity:.8;margin-bottom:4px;font-family:IBM Plex Sans,sans-serif';
+  o.innerHTML='<s>'+f(170000)+'</s> &nbsp;<b style="color:#27ae60">-12%</b> · oferta hasta el 1 de diciembre';
+  pr.parentNode.insertBefore(o,pr); })();
 </script>
 </body>
 </html>
