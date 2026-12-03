@@ -167,5 +167,14 @@ function ppAdd(){
 /* modo claro: misma preferencia que el catálogo */
 function ppTheme(){var l=document.body.classList.toggle('light');try{localStorage.setItem('vp_theme',l?'light':'dark')}catch(e){}}
 </script>
+<script>
+/* oferta especial (precio por tiempo limitado) */
+(function(){
+  var f=function(n){return "\u20a1"+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,".");};
+  var pr=document.querySelector('.pp-price'); if(!pr)return; pr.textContent=f(120000); pr.setAttribute('data-crc',f(120000)); pr.setAttribute('data-usd','$231');
+  var o=document.createElement('div'); o.style.cssText='font-size:14px;opacity:.8;margin-bottom:4px;font-family:IBM Plex Sans,sans-serif';
+  o.innerHTML='<s>'+f(145000)+'</s> &nbsp;<b style="color:#27ae60">-17%</b> · precio especial por tiempo limitado';
+  pr.parentNode.insertBefore(o,pr); })();
+</script>
 </body>
 </html>

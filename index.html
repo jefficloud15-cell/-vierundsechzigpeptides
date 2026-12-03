@@ -3926,6 +3926,26 @@ const PRODUCTS = {"Retatrutide 10mg": {"name_es": "Retatrutide 10mg", "name_en":
   });
 })();
 
+(function(){
+  /* oferta especial sin fecha de cierre: Retatrutide 40mg */
+  var O = {"Retatrutide 40mg":[145000,120000,17]};
+  var crc = function(n){ return "\u20a1" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); };
+  var usd = function(n){ return "$" + Math.round(n / 519.5); };
+  document.querySelectorAll(".pc").forEach(function(card){
+    var add = card.querySelector(".pc-add"); if (!add) return;
+    var m = add.getAttribute("onclick").match(/'(.+)'/); var k = m && m[1], o = k && O[k], P = k && PRODUCTS[k];
+    if (!o || !P || card.querySelector(".pc-offer-badge")) return;
+    P.old_crc = crc(o[0]); P.old_usd = usd(o[0]); P.crc = crc(o[1]); P.usd = usd(o[1]);
+    var pr = card.querySelector(".pc-price");
+    pr.setAttribute("data-crc", P.crc); pr.setAttribute("data-usd", P.usd); pr.textContent = P.crc;
+    var old = document.createElement("div"); old.className = "pc-price-old";
+    old.setAttribute("data-crc", P.old_crc); old.setAttribute("data-usd", P.old_usd); old.textContent = P.old_crc;
+    pr.parentNode.insertBefore(old, pr);
+    var b = document.createElement("span"); b.className = "pc-offer-badge"; b.textContent = "-" + o[2] + "%";
+    card.querySelector(".pc-img").appendChild(b);
+  });
+})();
+
 // ── MODAL ─────────────────────────────────────────────────
 let currentProduct = null;
 let currentProductKey = null;
