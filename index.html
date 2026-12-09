@@ -3908,7 +3908,7 @@ const PRODUCTS = {"Retatrutide 10mg": {"name_es": "Retatrutide 10mg", "name_en":
 /* Ofertas vigentes: precio tachado + badge en el catálogo. Se apagan solas al cerrar la ventana. */
 (function(){
   if (Date.now() > new Date("2026-12-01T23:59:59-06:00").getTime()) return;
-  var O = {"KLOW 80mg":[80000,64000,20],"Retatrutide 10mg":[65000,55000,15],"Retatrutide 20mg":[81000,64800,20],"Retatrutide 60mg":[170000,148000,12],"BPC-157 10mg":[40000,32000,20],"TR 40mg":[125000,100000,20],"Tesamorelin 10mg":[60000,51000,15],"TB-500 10mg":[44000,35500,19]};
+  var O = {"KLOW 80mg":[80000,64000,20],"Retatrutide 10mg":[65000,55000,15],"Retatrutide 60mg":[170000,148000,12],"BPC-157 10mg":[40000,32000,20],"TR 40mg":[125000,100000,20],"Tesamorelin 10mg":[60000,51000,15],"TB-500 10mg":[44000,35500,19]};
   var crc = function(n){ return "\u20a1" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); };
   var usd = function(n){ return "$" + Math.round(n / 519.5); };
   document.querySelectorAll(".pc").forEach(function(card){
