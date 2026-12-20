@@ -67,6 +67,11 @@
     </div>
   </div>
 
+<section class="pp-rel">
+  <h2 class="pp-h2">También en GLP-1 &amp; Triple Agonistas</h2>
+  <div class="rel-grid"><a class="rel-card" href="tr-50mg.html"><img src="../img/t/tr-50mg.webp" alt="TR 50mg Costa Rica" loading="lazy" width="900" height="900"><span class="rel-name">TR 50mg</span><span class="rel-price">₡82.000</span></a><a class="rel-card" href="tr-60mg.html"><img src="../img/t/tr-60mg.webp" alt="TR 60mg Costa Rica" loading="lazy" width="900" height="900"><span class="rel-name">TR 60mg</span><span class="rel-price">₡92.000</span></a><a class="rel-card" href="retatrutide-10mg.html"><img src="../img/t/retatrutide-10mg.webp" alt="Retatrutide 10mg" loading="lazy" width="900" height="900"><span class="rel-name">Retatrutide 10mg</span><span class="rel-price">₡55.000</span></a><a class="rel-card" href="retatrutide-20mg.html"><img src="../img/t/retatrutide-20mg.webp" alt="Retatrutide 20mg" loading="lazy" width="900" height="900"><span class="rel-name">Retatrutide 20mg</span><span class="rel-price">₡81.000</span></a><a class="rel-card" href="retatrutide-30mg.html"><img src="../img/t/retatrutide-30mg.webp" alt="Retatrutide 30mg" loading="lazy" width="900" height="900"><span class="rel-name">Retatrutide 30mg</span><span class="rel-price">₡98.000</span></a><a class="rel-card" href="retatrutide-40mg.html"><img src="../img/t/retatrutide-40mg.webp" alt="Retatrutide 40mg" loading="lazy" width="900" height="900"><span class="rel-name">Retatrutide 40mg</span><span class="rel-price">₡145.000</span></a><a class="rel-card" href="tr-15mg.html"><img src="../img/t/tr-15mg.webp" alt="TR 15mg" loading="lazy" width="900" height="900"><span class="rel-name">TR 15mg</span><span class="rel-price">₡52.000</span></a><a class="rel-card" href="tr-20mg.html"><img src="../img/t/tr-20mg.webp" alt="TR 20mg" loading="lazy" width="900" height="900"><span class="rel-name">TR 20mg</span><span class="rel-price">₡60.000</span></a></div>
+</section>
+
 <section class="pp-tech" id="ficha">
   <h2 class="pp-h2">Ficha técnica <span>Technical data sheet</span></h2>
 
@@ -103,10 +108,7 @@
   <div class="tech-sec"><h4>Compliance Notice</h4><p>This compound is <b>FOR RESEARCH USE ONLY</b> as an analytical reference material. The structural characteristics of this compound correspond to LY3298176, a synthetic dual GIP/GLP-1 receptor agonist. This research material is not an investigational drug product, is not intended for human or veterinary use, and has not been independently evaluated as a research compound. Misuse of this product is strictly prohibited and may violate applicable law. By purchasing this product, buyer represents and warrants that it will be used only for in vitro research purposes.</p></div>
 </section>
 
-<section class="pp-rel">
-  <h2 class="pp-h2">También en GLP-1 &amp; Triple Agonistas</h2>
-  <div class="rel-grid"><a class="rel-card" href="retatrutide-10mg.html"><img src="../img/t/retatrutide-10mg.webp" alt="Retatrutide 10mg" loading="lazy" width="900" height="900"><span class="rel-name">Retatrutide 10mg</span><span class="rel-price">₡65.000</span></a><a class="rel-card" href="retatrutide-20mg.html"><img src="../img/t/retatrutide-20mg.webp" alt="Retatrutide 20mg" loading="lazy" width="900" height="900"><span class="rel-name">Retatrutide 20mg</span><span class="rel-price">₡81.000</span></a><a class="rel-card" href="retatrutide-30mg.html"><img src="../img/t/retatrutide-30mg.webp" alt="Retatrutide 30mg" loading="lazy" width="900" height="900"><span class="rel-name">Retatrutide 30mg</span><span class="rel-price">₡98.000</span></a><a class="rel-card" href="retatrutide-40mg.html"><img src="../img/t/retatrutide-40mg.webp" alt="Retatrutide 40mg" loading="lazy" width="900" height="900"><span class="rel-name">Retatrutide 40mg</span><span class="rel-price">₡145.000</span></a><a class="rel-card" href="tr-15mg.html"><img src="../img/t/tr-15mg.webp" alt="TR 15mg" loading="lazy" width="900" height="900"><span class="rel-name">TR 15mg</span><span class="rel-price">₡52.000</span></a><a class="rel-card" href="tr-20mg.html"><img src="../img/t/tr-20mg.webp" alt="TR 20mg" loading="lazy" width="900" height="900"><span class="rel-name">TR 20mg</span><span class="rel-price">₡60.000</span></a></div>
-</section>
+
 </main>
 
 <footer class="pp-foot">
@@ -164,28 +166,31 @@ function ppAdd(){
   }catch(e){ location.href='../index.html#cat'; }
 }
 </script>
-<!-- oferta-reta30 -->
+<!-- ofertas-producto -->
 <script>
-/* Oferta Reta 30mg -15% (98.000 -> 83.300) hasta el 15/12/2026. Se apaga sola. */
+/* Ofertas en fichas de producto. Se apagan solas al cerrar la ventana. */
 (function(){
-  if (Date.now() > new Date("2026-12-15T23:59:59-06:00").getTime()) return;
-  var OLD = "\u20a198.000", NEW = "\u20a183.300";
-  if (/retatrutide-30mg\.html/.test(location.pathname)) {
-    var pp = document.querySelector('.pp-price');
-    if (pp) {
-      pp.setAttribute('data-crc', NEW); pp.textContent = NEW;
-      var o = document.createElement('div');
-      o.className = 'pp-price-old'; o.textContent = OLD;
-      o.style.cssText = "font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:500;color:var(--mu);text-decoration:line-through;margin-bottom:8px";
-      pp.parentNode.insertBefore(o, pp);
-      var t = document.createElement('div');
-      t.className = 'pp-off'; t.textContent = '-15% \u00b7 oferta hasta el 15 de diciembre';
-      t.style.cssText = 'display:inline-block;margin-top:12px;padding:6px 12px;border:1px solid var(--br);border-radius:999px;font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gl)';
-      pp.parentNode.appendChild(t);
+  if (Date.now() > new Date("2026-12-21T23:59:59-06:00").getTime()) return;
+  var OF = {"retatrutide-30mg":["\u20a198.000","\u20a183.300",15],"retatrutide-60mg":["\u20a1170.000","\u20a1148.000",12]};
+  Object.keys(OF).forEach(function(slug){
+    var old = OF[slug][0], nw = OF[slug][1], pct = OF[slug][2];
+    if (location.pathname.indexOf("/" + slug + ".html") !== -1 || location.pathname.slice(-(slug.length + 5)) === slug + ".html") {
+      var pp = document.querySelector('.pp-price');
+      if (pp && !pp.getAttribute('data-oferta')) {
+        pp.setAttribute('data-oferta', '1'); pp.setAttribute('data-crc', nw); pp.textContent = nw;
+        var o = document.createElement('div');
+        o.className = 'pp-price-old'; o.textContent = old;
+        o.style.cssText = "font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:500;color:var(--mu);text-decoration:line-through;margin-bottom:8px";
+        pp.parentNode.insertBefore(o, pp);
+        var t = document.createElement('div');
+        t.className = 'pp-off'; t.textContent = '-' + pct + '% \u00b7 oferta hasta el 21 de diciembre';
+        t.style.cssText = 'display:inline-block;margin-top:12px;padding:6px 12px;border:1px solid var(--br);border-radius:999px;font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gl)';
+        pp.parentNode.appendChild(t);
+      }
     }
-  }
-  document.querySelectorAll('a.rel-card[href$="retatrutide-30mg.html"] .rel-price').forEach(function(el){
-    el.innerHTML = '<s style="color:var(--mu);font-weight:500;margin-right:6px">' + OLD + '</s>' + NEW;
+    document.querySelectorAll('a.rel-card[href$="' + slug + '.html"] .rel-price').forEach(function(el){
+      el.innerHTML = '<s style="color:var(--mu);font-weight:500;margin-right:6px">' + old + '</s>' + nw;
+    });
   });
 })();
 </script>
